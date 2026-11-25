@@ -1,0 +1,73 @@
+/*Educational background section*/
+
+.edubg{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 6em;
+}
+
+.title{
+    text-align: center;
+    border: 3px solid black;
+    background-color: white;
+    height: 100%;
+    margin-bottom: 0.5em;
+}
+
+.educontent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.educontent img{
+    border: 3px solid hwb(278 8.7% 45.3%);
+}
+
+.edutext{
+    width: 65ch;
+    margin-left: 2em;
+    text-align: justify;
+}
+
+.edutext h2{
+    margin-bottom: 0.5em;
+}
+
+/*Traits section*/
+
+.traitsbg{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2em;
+}
+
+.traitheaders{
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.traitheaders h2{
+    margin: 0 5em;
+    font-size: 3.7rem;
+    font-weight: 800;
+}
+
+.traitslist{
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.traitslist li{
+    margin: 0 15em 0 10em;
+    font-size: 2rem;
+}
