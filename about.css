@@ -1,3 +1,10 @@
+img{
+    border: 3px solid hwb(278 8.7% 45.3%);
+}
+h2{
+    color: yellow;
+}
+
 .title{
     text-align: center;
     border: 3px solid black;
@@ -10,7 +17,7 @@
 /*Educational background section*/
 
 .edubg{
-    background-color: blue;
+    /*background-color: blue;*/
     display: flex;
     justify-content: center;
     align-items: center;
@@ -22,10 +29,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-}
-
-.educontent img{
-    border: 3px solid hwb(278 8.7% 45.3%);
+    color: white;
 }
 
 .edutext{
@@ -41,45 +45,46 @@
 /*Traits section*/
 
 .traitsbg{
-    background-color: blue;
+    /*background-color: blue;*/
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    margin-top: 2em;
+    margin: 3em 0;
 }
 
-.traitheaders{
-    margin-top: 0;
+.traitwrap{
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    color: white;
 }
 
-.traitheaders h2{
-    margin: 0 5em;
+.traitwrap h2{
     font-size: 3.7rem;
     font-weight: 800;
 }
 
-.traitslist{
-    margin-top: 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.traitwrap li{
+    margin: 0 3em;
 }
 
-.traitslist li{
-    margin: 0 15em 0 10em;
-    font-size: 2rem;
+.strengths{
+    margin: 0 5em;
 }
+
+.weaknesses{
+    margin: 0 5em;
+}
+
+/*Values section*/
 
 .valuesbg{
-    background-color: blue;
+    /*background-color: blue;*/
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    margin-top: 2em;
+    margin: 3em 0;
 }
 
 .valuescontent{
@@ -87,20 +92,77 @@
     justify-content: center;
     text-align: center;
     margin-top: 4em;
+    width: 80vw;
+    color: white;
 }
 
-.vismis{
-    display: flex;
-    justify-content: center;
-    text-align: center;
-    margin-top: 4em;
+.value1{
+    margin: 0 1em;
 }
 
-.achievementsbg{
-    background-color: blue;
+.value2{
+    margin: 0 1em;
+}
+
+.value3{
+    margin: 0 1em;
+}
+
+/*Vision & Mission section*/
+
+.vismisbg{
+    /*background-color: blue;*/
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    margin: 3em 0;
+}
+
+.vismis{
     margin-top: 2em;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.vision{
+    width: 10vw;
+    margin: 0 15em;
+}
+
+.mission{
+    width: 10vw;
+    margin: 0 15em;
+}
+
+/*Achievements section*/
+
+.achievementsbg{
+    /*background-color: blue;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 3em 0;
+}
+
+.achievementports{
+    display: flex;
+    justify-content: center;
+    margin: 2em 0;
+}
+
+.portrait1{
+    margin: 0 5em;
+}
+
+.portrait2{
+    margin: 0 5em;
+}
+
+.achievementlist{
+    text-align: center;
+    color: white;
 }
