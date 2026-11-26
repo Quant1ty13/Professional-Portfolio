@@ -1,3 +1,12 @@
+.title{
+    text-align: center;
+    border: 3px solid black;
+    background-color: white;
+    height: 100%;
+    margin-bottom: 0.5em;
+}
+
+
 /*Educational background section*/
 
 .edubg{
@@ -7,14 +16,6 @@
     align-items: center;
     flex-direction: column;
     margin-top: 6em;
-}
-
-.title{
-    text-align: center;
-    border: 3px solid black;
-    background-color: white;
-    height: 100%;
-    margin-bottom: 0.5em;
 }
 
 .educontent{
@@ -70,4 +71,36 @@
 .traitslist li{
     margin: 0 15em 0 10em;
     font-size: 2rem;
+}
+
+.valuesbg{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2em;
+}
+
+.valuescontent{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 4em;
+}
+
+.vismis{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 4em;
+}
+
+.achievementsbg{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2em;
 }
