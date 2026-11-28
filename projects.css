@@ -1,0 +1,46 @@
+main{
+    margin-top: 7vh;
+}
+
+.title{
+    text-align: center;
+    border: 3px solid black;
+    background-color: white;
+    margin-bottom: 0.5em;
+}
+
+.workbg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 3em 0;
+}
+
+.rows{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 2em 5em;
+}
+
+.rows h2{
+    height: 2em;
+    margin-bottom: 0.25em;
+}
+
+.rows p{
+    height: 5em;
+    margin-bottom: 0.25em;
+}
+
+.works{
+    box-shadow: 5px 5px 10px black;
+    border: 3px solid black;
+    height: 33em;
+    width: 50em;
+    padding: 5em;
+    background-color: white;
+    margin: 0 4em;
+}

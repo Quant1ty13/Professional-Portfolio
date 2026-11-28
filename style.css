@@ -78,6 +78,6 @@ footer{
     line-height: 1.25em;
 }
 
-.scrollable-content::-webkit-scrollbar{
+.scroll::-webkit-scrollbar{
     display: none;
 }
