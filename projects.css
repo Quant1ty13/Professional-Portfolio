@@ -35,6 +35,12 @@ main{
     margin-bottom: 0.25em;
 }
 
+.rows a:hover{
+    color: yellow;
+    background-color: black;
+    transition: 0.5s ease;
+}
+
 .works{
     box-shadow: 5px 5px 10px black;
     border: 3px solid black;

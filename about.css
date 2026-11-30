@@ -15,17 +15,16 @@ main{
     margin-bottom: 0.5em;
 }
 
-
-/*Educational background section*/
-
-.edubg{
-    /*background-color: blue;*/
+.bg{
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    margin: 3em 0;
+    margin: 8em 0;
 }
+
+
+/*Educational background section*/
 
 .educontent{
     display: flex;
@@ -80,15 +79,6 @@ main{
 
 /*Values section*/
 
-.valuesbg{
-    /*background-color: blue;*/
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    margin: 3em 0;
-}
-
 .valuescontent{
     display: flex;
     justify-content: center;
@@ -96,6 +86,10 @@ main{
     margin-top: 4em;
     width: 80vw;
     color: white;
+}
+
+.valuescontent p{
+    text-align: justify;
 }
 
 .value1{
@@ -112,43 +106,34 @@ main{
 
 /*Vision & Mission section*/
 
-.vismisbg{
-    /*background-color: blue;*/
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    margin: 3em 0;
-}
-
 .vismis{
     margin-top: 2em;
     display: flex;
     justify-content: center;
-    text-align: center;
+    text-align: left;
     color: white;
 }
 
+.vismis h2{
+    font-size: 3.7rem;
+    font-weight: 800;
+}
+
+.vismis p{
+    text-align: justify;
+}
+
 .vision{
-    width: 10vw;
+    width: 12em;
     margin: 0 15em;
 }
 
 .mission{
-    width: 10vw;
+    width: 12em;
     margin: 0 15em;
 }
 
 /*Achievements section*/
-
-.achievementsbg{
-    /*background-color: blue;*/
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    margin: 3em 0;
-}
 
 .achievementports{
     display: flex;
@@ -167,4 +152,59 @@ main{
 .achievementlist{
     text-align: center;
     color: white;
+}
+
+.achievementlist h3{
+    line-height: 2em;
+}
+
+/*Skills section*/
+
+.skillset{
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+.skillset h2{
+    font-size: 3.7rem;
+    color: yellow;
+    font-weight: 800;
+}
+
+.skillset li{
+    margin: 0 3em;
+}
+
+.softskills{
+    margin: 0 5em;
+}
+
+.hardskills{
+    margin: 0 5em;
+}
+
+/*Goals section*/
+
+.year{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 75%;
+    background-color: white;
+    padding: 1em;
+    margin-bottom: 2em;
+}
+
+.numberyear{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid hwb(278 8.7% 45.3%);
+    border-radius: 100%;
+    background-color: hwb(278 8.7% 45.3%);
+    width: 3.5em;
+    height: 3.5em;
+    padding: 1em;
+    margin: 1em 2.5em 1em 2em;
 }
