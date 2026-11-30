@@ -6,10 +6,16 @@ img{
     border: 3px solid hwb(278 8.7% 45.3%);
 }
 
+.wrapper{
+    display: flex;
+    justify-content: center;
+}
+
 .title{
     text-align: center;
     border: 3px solid black;
     background-color: white;
+    margin-top: 2em;
     margin-bottom: 0.5em;
 }
 
@@ -18,7 +24,7 @@ img{
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    margin: 3em 0;
+    margin: 1em;
 }
 
 .rows{
@@ -51,8 +57,8 @@ img{
 .works{
     height: 33em;
     width: 50em;
-    padding: 5em;
-    margin: 0 4em;
+    padding: 2em;
+    margin: 2em;
 }
 
 .works h2{
@@ -61,4 +67,40 @@ img{
 
 .works p{
     color: white;
+}
+
+/*FOR RESPONSIVENESS AND COMPATIBILITY*/
+
+/*iPhone*/
+@media screen and (max-aspect-ratio: 16/9){
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    main video{
+        height: 100%;
+        width: auto;
+    }
+    .rows{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+/*iPad*/
+@media screen and (max-aspect-ratio: 4/3){
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    main video{
+        height: 100%;
+        width: auto;
+    }
+    .rows{
+        display: flex;
+        flex-direction: column;
+    }
 }

@@ -64,6 +64,7 @@ img{
         justify-content: center;
         align-items: center;
     }
+
     main video{
         height: 100%;
         width: auto;
@@ -74,11 +75,13 @@ img{
         font-size: 1.5rem;
         font-weight: 400;
     }
+
     .profile{
         display: flex;
         flex-direction: column;
         flex-wrap: wrap;
     }
+
     .content{
         display: flex;
         flex-direction: column;
@@ -98,6 +101,7 @@ img{
         justify-content: center;
         align-items: center;
     }
+
     main video{
         height: 100%;
         width: auto;
@@ -108,11 +112,13 @@ img{
         font-size: 1.5rem;
         font-weight: 400;
     }
+
     .profile{
         display: flex;
         flex-direction: column;
         flex-wrap: wrap;
     }
+    
     .content{
         display: flex;
         flex-direction: column;
