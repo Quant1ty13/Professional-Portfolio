@@ -3,7 +3,7 @@ img{
 }
 
 h2{
-    color: yellow;
+    color: hwb(61 8.6% 13.6%);
 }
 main{
     margin-top: 7vh;
@@ -16,8 +16,8 @@ main{
 
 .title{
     text-align: center;
-    border: 3px solid black;
-    background-color: white;
+    border: 3px solid hwb(312 12.7% 100% / 0.01);
+    background-color: hwb(312 100% 7.5%);
     margin-bottom: 0.5em;
 }
 
@@ -36,7 +36,7 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 .edutext{
@@ -64,7 +64,7 @@ main{
 .traitwrap{
     display: flex;
     justify-content: center;
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 .traitwrap h2{
@@ -92,7 +92,7 @@ main{
     text-align: center;
     margin-top: 4em;
     width: 80vw;
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 .valuescontent p{
@@ -110,7 +110,7 @@ main{
     display: flex;
     justify-content: center;
     text-align: left;
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 .vismis h2{
@@ -150,7 +150,7 @@ main{
 
 .achievementlist{
     text-align: center;
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 .achievementlist h3{
@@ -162,12 +162,12 @@ main{
 .skillset{
     display: flex;
     justify-content: center;
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 .skillset h2{
     font-size: 3.7rem;
-    color: yellow;
+    color: hwb(61 8.6% 13.6%);
     font-weight: 800;
 }
 
@@ -208,12 +208,12 @@ main{
 }
 
 .yearcontent h2{
-    color: yellow;
+    color: hwb(61 8.6% 13.6%);
     margin: 0.4em 0;
 }
 
 .yearcontent p{
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 /*FOR RESPONSIVENESS AND COMPATIBILITY*/

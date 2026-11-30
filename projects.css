@@ -13,8 +13,8 @@ img{
 
 .title{
     text-align: center;
-    border: 3px solid black;
-    background-color: white;
+    border: 3px solid hwb(312 12.7% 100% / 0.01);
+    background-color: hwb(312 100% 7.5%);
     margin-top: 2em;
     margin-bottom: 0.5em;
 }
@@ -46,11 +46,11 @@ img{
 }
 
 .rows a{
-    color: yellow;
+    color: hwb(61 8.6% 13.6%);
 }
 
 .rows a:hover{
-    color: pink;
+    color: hwb(312 64.8% 7.7%);
     transition: 0.5s ease;
 }
 
@@ -62,11 +62,11 @@ img{
 }
 
 .works h2{
-    color: yellow;
+    color: hwb(61 8.6% 13.6%);
 }
 
 .works p{
-    color: white;
+    color: hwb(312 100% 7.5%);
 }
 
 /*FOR RESPONSIVENESS AND COMPATIBILITY*/
