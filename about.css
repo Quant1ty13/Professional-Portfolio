@@ -1,6 +1,7 @@
 img{
     border: 3px solid hwb(278 8.7% 45.3%);
 }
+
 h2{
     color: yellow;
 }
@@ -191,7 +192,6 @@ main{
     justify-content: center;
     align-items: center;
     width: 75%;
-    background-color: white;
     padding: 1em;
     margin-bottom: 2em;
 }
@@ -207,4 +207,13 @@ main{
     height: 3.5em;
     padding: 1em;
     margin: 1em 2.5em 1em 2em;
+}
+
+.yearcontent h2{
+    color: yellow;
+    margin: 0.4em 0;
+}
+
+.yearcontent p{
+    color: white;
 }

@@ -2,6 +2,10 @@ main{
     margin-top: 7vh;
 }
 
+img{
+    border: 3px solid hwb(278 8.7% 45.3%);
+}
+
 .title{
     text-align: center;
     border: 3px solid black;
@@ -35,18 +39,26 @@ main{
     margin-bottom: 0.25em;
 }
 
-.rows a:hover{
+.rows a{
     color: yellow;
-    background-color: black;
+}
+
+.rows a:hover{
+    color: pink;
     transition: 0.5s ease;
 }
 
 .works{
-    box-shadow: 5px 5px 10px black;
-    border: 3px solid black;
     height: 33em;
     width: 50em;
     padding: 5em;
-    background-color: white;
     margin: 0 4em;
+}
+
+.works h2{
+    color: yellow;
+}
+
+.works p{
+    color: white;
 }

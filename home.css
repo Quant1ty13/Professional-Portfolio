@@ -1,3 +1,7 @@
+img{
+    border: 3px solid hwb(278 8.7% 45.3%);
+}
+
 .wrapper{
     display: flex;
     justify-content: center;
