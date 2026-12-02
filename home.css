@@ -1,5 +1,5 @@
 img{
-    border: 3px solid hwb(278 8.7% 45.3%);
+    border: 3px solid var(--primary);
 }
 
 .wrapper{
@@ -15,14 +15,14 @@ img{
     flex-wrap: wrap;
     align-items: center;
     text-align: center;
-    color: hwb(312 100% 7.5%);
+    color: var(--white);
     width: 90vw;
 }
 
 .name{
     font-size: 3rem;
     font-weight: 800;
-    color: hwb(61 8.6% 13.6%);
+    color: var(--accent);
 }
 
 .content{

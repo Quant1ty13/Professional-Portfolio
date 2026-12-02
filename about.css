@@ -1,10 +1,15 @@
 img{
-    border: 3px solid hwb(278 8.7% 45.3%);
+    border: 3px solid var(--primary);
 }
 
 h2{
-    color: hwb(61 8.6% 13.6%);
+    color: var(--accent);
 }
+
+p, li, h3{
+    color: var(--white);
+}
+
 main{
     margin-top: 7vh;
 }
@@ -16,8 +21,8 @@ main{
 
 .title{
     text-align: center;
-    border: 3px solid hwb(312 12.7% 100% / 0.01);
-    background-color: hwb(312 100% 7.5%);
+    border: 3px solid var(--black);
+    background-color: var(--white);
     margin-bottom: 0.5em;
 }
 
@@ -36,7 +41,6 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
-    color: hwb(312 100% 7.5%);
 }
 
 .edutext{
@@ -53,7 +57,7 @@ main{
 
 /*Traits section*/
 
-.traitsbg{
+.traitsbg{ /*remove this*/
     display: flex;
     justify-content: center;
     align-items: center;
@@ -64,7 +68,6 @@ main{
 .traitwrap{
     display: flex;
     justify-content: center;
-    color: hwb(312 100% 7.5%);
 }
 
 .traitwrap h2{
@@ -76,11 +79,7 @@ main{
     margin: 0 3em;
 }
 
-.strengths{
-    margin: 0 5em;
-}
-
-.weaknesses{
+.strengths, .weaknesses{
     margin: 0 5em;
 }
 
@@ -92,7 +91,6 @@ main{
     text-align: center;
     margin-top: 4em;
     width: 80vw;
-    color: hwb(312 100% 7.5%);
 }
 
 .valuescontent p{
@@ -110,7 +108,6 @@ main{
     display: flex;
     justify-content: center;
     text-align: left;
-    color: hwb(312 100% 7.5%);
 }
 
 .vismis h2{
@@ -122,12 +119,7 @@ main{
     text-align: justify;
 }
 
-.vision{
-    width: 12em;
-    margin: 0 15em;
-}
-
-.mission{
+.vision, .mission{
     width: 12em;
     margin: 0 15em;
 }
@@ -140,17 +132,12 @@ main{
     margin: 2em 0;
 }
 
-.portrait1{
-    margin: 0 5em;
-}
-
-.portrait2{
+.portrait1, .portrait2{
     margin: 0 5em;
 }
 
 .achievementlist{
     text-align: center;
-    color: hwb(312 100% 7.5%);
 }
 
 .achievementlist h3{
@@ -162,12 +149,10 @@ main{
 .skillset{
     display: flex;
     justify-content: center;
-    color: hwb(312 100% 7.5%);
 }
 
 .skillset h2{
     font-size: 3.7rem;
-    color: hwb(61 8.6% 13.6%);
     font-weight: 800;
 }
 
@@ -175,11 +160,7 @@ main{
     margin: 0 3em;
 }
 
-.softskills{
-    margin: 0 5em;
-}
-
-.hardskills{
+.softskills, .hardskills{
     margin: 0 5em;
 }
 
@@ -198,9 +179,9 @@ main{
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 3px solid hwb(278 8.7% 45.3%);
+    border: 3px solid var(--primary);
     border-radius: 100%;
-    background-color: hwb(278 8.7% 45.3%);
+    background-color: var(--primary);
     width: 3.5em;
     height: 3.5em;
     padding: 1em;
@@ -208,18 +189,13 @@ main{
 }
 
 .yearcontent h2{
-    color: hwb(61 8.6% 13.6%);
     margin: 0.4em 0;
-}
-
-.yearcontent p{
-    color: hwb(312 100% 7.5%);
 }
 
 /*FOR RESPONSIVENESS AND COMPATIBILITY*/
 
 /*iPhone*/
-@media screen and (max-aspect-ratio: 16/9){
+@media screen and (max-aspect-ratio: 16/9){ /*Preferably change this into (max-width: 400px)*/
     main{
         display: flex;
         flex-direction: column;

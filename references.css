@@ -14,14 +14,14 @@
 }
 
 .linkcontainer h2{
-    color: hwb(312 100% 7.5%);
+    color: var(--white);
 }
 
 .linkcontainer a{
-    color: hwb(61 8.6% 13.6%);
+    color: var(--accent);
 }
 
 .linkcontainer a:hover{
-    color: hwb(312 64.8% 7.7%);
+    color: var(--pink);
     transition: 0.5s ease;
 }

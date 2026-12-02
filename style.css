@@ -1,3 +1,11 @@
+:root{
+    --primary: hwb(278 8.7% 45.3%);
+    --accent: hwb(61 8.6% 13.6%);
+    --pink: hwb(312 64.8% 7.7%);
+    --white: hwb(312 100% 7.5%);
+    --black: hwb(312 12.7% 100% / 0.01);
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -13,7 +21,7 @@ nav{
     width: 100%;
     height: 7.5vh;
     position: fixed;
-    background-color: hwb(278 8.7% 45.3%);
+    background-color: var(--primary);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -30,12 +38,12 @@ nav{
 }
 .Menu li a{
     font-size: 2vh;
-    color: white;
+    color: var(--white);
     text-decoration: none;
 }
 .Menu li a:hover{
-    color: black;
-    background-color: white;
+    color: var(--black);
+    background-color: var(--white);
     transition: 0.5s ease;
 }
 
@@ -68,8 +76,8 @@ footer{
     height: 7.5vh;
     width: 100%;
     align-content: center;
-    color: white;
-    background-color: hwb(278 8.7% 45.3%);
+    color: var(--white);
+    background-color: var(--primary);
     z-index: 1;
 }
 .footercontent{

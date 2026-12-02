@@ -3,7 +3,7 @@ main{
 }
 
 img{
-    border: 3px solid hwb(278 8.7% 45.3%);
+    border: 3px solid var(--primary);
 }
 
 .wrapper{
@@ -13,8 +13,8 @@ img{
 
 .title{
     text-align: center;
-    border: 3px solid hwb(312 12.7% 100% / 0.01);
-    background-color: hwb(312 100% 7.5%);
+    border: 3px solid var(--black);
+    background-color: var(--white);
     margin-top: 2em;
     margin-bottom: 0.5em;
 }
@@ -46,11 +46,11 @@ img{
 }
 
 .rows a{
-    color: hwb(61 8.6% 13.6%);
+    color: var(--accent);
 }
 
 .rows a:hover{
-    color: hwb(312 64.8% 7.7%);
+    color: var(--pink);
     transition: 0.5s ease;
 }
 
@@ -62,11 +62,11 @@ img{
 }
 
 .works h2{
-    color: hwb(61 8.6% 13.6%);
+    color: var(--accent);
 }
 
 .works p{
-    color: hwb(312 100% 7.5%);
+    color: var(--white);
 }
 
 /*FOR RESPONSIVENESS AND COMPATIBILITY*/
