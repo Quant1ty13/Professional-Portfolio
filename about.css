@@ -200,10 +200,17 @@ main{
         display: flex;
         flex-direction: column;
         align-items: center;
+        /*height: 100vh;
+        width: 100vw;*/ /*At another time, this helps in making sure that the content does not force the user to zoom out*/
     }
     main video{
         height: 100%;
         width: auto;
+    }
+
+    .loading{
+        height: 100%;
+        width: 100%;
     }
 
     .bg{
@@ -344,6 +351,11 @@ main{
     main video{
         height: 100%;
         width: auto;
+    }
+
+    .loading{
+        height: 100%;
+        width: 100%;
     }
 
     .bg{

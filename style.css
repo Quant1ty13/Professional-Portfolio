@@ -89,3 +89,40 @@ footer{
 .scroll::-webkit-scrollbar{
     display: none;
 }
+
+.loading{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(41, 6, 48, 0.81);
+    transition: opacity 0.75s, visibility 0.75s;
+    z-index: 2;
+}
+.loading-hidden{
+    opacity: 0;
+    visibility: hidden;
+}
+.loading::after{
+    content: "";
+    width: 75px;
+    height: 75px;
+    border: 10px solid var(--white);
+    border-radius: 50%;
+    border-top-color: var(--accent);
+    animation: loading 0.75s ease infinite;
+}
+@keyframes loading{
+    from{
+        transform: rotate(0turn);
+    }
+    to{
+        transform: rotate(1turn);
+    }
+}

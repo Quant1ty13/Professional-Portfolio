@@ -70,6 +70,11 @@ img{
         width: auto;
     }
 
+    .loading{
+        height: 100%;
+        width: 100%;
+    }
+
     .name{
         margin-top: 30em;
         font-size: 1.5rem;
@@ -105,6 +110,11 @@ img{
     main video{
         height: 100%;
         width: auto;
+    }
+
+    .loading{
+        height: 100%;
+        width: 100%;
     }
 
     .name{
