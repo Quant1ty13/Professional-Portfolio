@@ -101,7 +101,7 @@ footer{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgba(41, 6, 48, 0.81);
+    background-color: rgba(41, 6, 48, 1);
     transition: opacity 0.75s, visibility 0.75s;
     z-index: 2;
 }
