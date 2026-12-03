@@ -193,6 +193,15 @@ main{
     margin: 0.4em 0;
 }
 
+.challengescontent{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 4em;
+    width: 80vw;
+    gap: 2rem;
+}
+
 /*FOR RESPONSIVENESS AND COMPATIBILITY*/
 
 /*iPhone*/
@@ -340,6 +349,15 @@ main{
     .yearcontent p{
         text-align: center;
     }
+    
+    .challengescontent{
+        display: flex;
+        flex-direction: column;
+    }
+
+    #visionboardimg{
+        height: 50vh;
+    }
 }
 
 /*iPad*/
@@ -484,5 +502,14 @@ main{
 
     .yearcontent p{
         text-align: center;
+    }
+
+    .challengescontent{
+        display: flex;
+        flex-direction: column;
+    }
+
+    #visionboardimg{
+        height: 50vh;
     }
 }
